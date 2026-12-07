@@ -9,3 +9,4 @@
 - Architectures: x86_64 and aarch64
 
 Runtime evidence: `publish/extra100-plain-week-runtime-x86-20261206.json` and `publish/extra100-plain-week-runtime-arm64-20261206.json`. Screenshots: `publish/precheck-screenshots/plain-week/x86_64/runtime-20261206.png` and `publish/precheck-screenshots/plain-week/aarch64/runtime-20261206.png`. Offline preparation only; no TerraMaster submission.
+- Package version: `1.0.0`
